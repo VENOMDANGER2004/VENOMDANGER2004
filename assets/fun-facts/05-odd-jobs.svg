@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A toolbox opens: code, chips, edits, data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .lid { transform-box: view-box; transform-origin: 131px 148px; animation: lid 6s ease-in-out infinite; }
+    @keyframes lid { 0%,8% { transform: rotate(0deg); } 18%,82% { transform: rotate(-16deg); } 94%,100% { transform: rotate(0deg); } }
+    .it0 { animation: it0 6s cubic-bezier(.3,1.4,.5,1) infinite; }
+    @keyframes it0 { 0%,12% { transform: translate(200px,158px) scale(.2); opacity: 0; } 28%,78% { transform: translate(80px,64px) scale(1); opacity: 1; } 90%,100% { transform: translate(200px,158px) scale(.2); opacity: 0; } }
+    .it1 { animation: it1 6s cubic-bezier(.3,1.4,.5,1) infinite; }
+    @keyframes it1 { 0%,16% { transform: translate(200px,158px) scale(.2); opacity: 0; } 32%,78% { transform: translate(158px,52px) scale(1); opacity: 1; } 90%,100% { transform: translate(200px,158px) scale(.2); opacity: 0; } }
+    .it2 { animation: it2 6s cubic-bezier(.3,1.4,.5,1) infinite; }
+    @keyframes it2 { 0%,20% { transform: translate(200px,158px) scale(.2); opacity: 0; } 36%,78% { transform: translate(242px,52px) scale(1); opacity: 1; } 90%,100% { transform: translate(200px,158px) scale(.2); opacity: 0; } }
+    .it3 { animation: it3 6s cubic-bezier(.3,1.4,.5,1) infinite; }
+    @keyframes it3 { 0%,24% { transform: translate(200px,158px) scale(.2); opacity: 0; } 40%,78% { transform: translate(320px,64px) scale(1); opacity: 1; } 90%,100% { transform: translate(200px,158px) scale(.2); opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <g class="it0"><g><text x="0" y="7" text-anchor="middle" class="mono" font-size="22" font-weight="700" fill="#08D9D6">&lt;/&gt;</text></g><text x="0" y="36" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">code</text></g>
+    <g class="it1"><g><rect x="-13" y="-13" width="26" height="26" rx="3" fill="#161B22" stroke="#FF2E63" stroke-width="2.5"/><rect x="-6" y="-6" width="12" height="12" fill="#FF2E63" fill-opacity="0.6"/><path d="M-7 -13 V-19 M-7 13 V19 M-13 -7 H-19 M13 -7 H19" stroke="#FF2E63" stroke-width="2"/><path d="M0 -13 V-19 M0 13 V19 M-13 0 H-19 M13 0 H19" stroke="#FF2E63" stroke-width="2"/><path d="M7 -13 V-19 M7 13 V19 M-13 7 H-19 M13 7 H19" stroke="#FF2E63" stroke-width="2"/></g><text x="0" y="36" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">chips</text></g>
+    <g class="it2"><g><rect x="-16" y="-6" width="32" height="20" rx="2" fill="#161B22" stroke="#EAEAEA" stroke-width="2.5"/><path d="M-16 -8 L14 -16 L16 -9 L-14 -1 Z" fill="#EAEAEA"/><path d="M-8 -11 L-3 -3 M2 -13 L7 -5" stroke="#0D0D0D" stroke-width="3"/></g><text x="0" y="36" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">edits</text></g>
+    <g class="it3"><g><rect x="-14" y="0" width="7" height="12" rx="1.5" fill="#FF2E63"/><rect x="-4" y="-10" width="7" height="22" rx="1.5" fill="#08D9D6"/><rect x="6" y="-4" width="7" height="16" rx="1.5" fill="#FF2E63"/></g><text x="0" y="36" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">data</text></g>
+    <rect x="135" y="146" width="130" height="46" rx="6" fill="#252A34" stroke="#FF2E63" stroke-width="2"/>
+    <rect x="186" y="160" width="28" height="10" rx="3" fill="#FF2E63" fill-opacity="0.5"/>
+    <g class="lid">
+      <rect x="131" y="134" width="138" height="14" rx="4" fill="#FF2E63"/>
+      <path d="M180 134 V126 H220 V134" fill="none" stroke="#FF2E63" stroke-width="4"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #05</text>
+</svg>

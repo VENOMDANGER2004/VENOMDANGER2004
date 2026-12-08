@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A funnel filters NaNs out of the data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .f { animation: fall 3s ease-in infinite; }
+    @keyframes fall { 0% { transform: translate(0,0); opacity: 0; } 12% { opacity: 1; } 80% { transform: translate(0,78px); opacity: 1; } 100% { transform: translate(0,90px); opacity: 0; } }
+    .o { animation: out 2s ease-in infinite; }
+    @keyframes out { 0% { transform: translate(0,0); opacity: 0; } 15% { opacity: 1; } 55% { transform: translate(0,38px); opacity: 1; } 100% { transform: translate(-60px,38px); opacity: 0; } }
+    .bad0 { animation: bad0 3s ease-in infinite; animation-delay: -0.0s; }
+    @keyframes bad0 { 0% { transform: translate(0,0); opacity: 0; } 10% { opacity: 1; } 40% { transform: translate(0,38px); opacity: 1; } 58% { transform: translate(110px,26px); opacity: 1; } 85% { transform: translate(128px,142px); opacity: 1; } 100% { transform: translate(128px,142px); opacity: 0; } }
+    .bad1 { animation: bad1 3s ease-in infinite; animation-delay: -1.5s; }
+    @keyframes bad1 { 0% { transform: translate(0,0); opacity: 0; } 10% { opacity: 1; } 40% { transform: translate(0,38px); opacity: 1; } 58% { transform: translate(60px,26px); opacity: 1; } 85% { transform: translate(78px,142px); opacity: 1; } 100% { transform: translate(78px,142px); opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <g class="f" style="animation-delay:-0.0s"><circle cx="150" cy="18" r="5" fill="#FF2E63"/></g>
+    <g class="f" style="animation-delay:-0.5s"><rect x="173" y="13" width="10" height="10" rx="2" fill="#EAEAEA" transform="rotate(20 178 18)"/></g>
+    <g class="f" style="animation-delay:-1.0s"><circle cx="205" cy="18" r="5" fill="#FF2E63"/></g>
+    <g class="f" style="animation-delay:-1.5s"><rect x="227" y="13" width="10" height="10" rx="2" fill="#EAEAEA" transform="rotate(20 232 18)"/></g>
+    <g class="f" style="animation-delay:-2.0s"><circle cx="250" cy="18" r="5" fill="#FF2E63"/></g>
+    <g class="f" style="animation-delay:-2.5s"><rect x="160" y="13" width="10" height="10" rx="2" fill="#EAEAEA" transform="rotate(20 165 18)"/></g>
+    <g class="bad0"><path d="M185 13 L195 23 M195 13 L185 23" stroke="#FF4D4D" stroke-width="3" stroke-linecap="round"/></g>
+    <g class="bad1"><path d="M235 13 L245 23 M245 13 L235 23" stroke="#FF4D4D" stroke-width="3" stroke-linecap="round"/></g>
+    <path d="M125 62 H275 L212 118 V138 H188 V118 Z" fill="#FF2E63" fill-opacity="0.08" stroke="#FF2E63" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M140 72 H260" stroke="#FF2E63" stroke-opacity="0.4" stroke-dasharray="4 5"/>
+    <circle class="o" cx="200" cy="140" r="4.5" fill="#FF2E63" style="animation-delay:-0.0s"/>
+    <circle class="o" cx="200" cy="140" r="4.5" fill="#FF2E63" style="animation-delay:-0.4s"/>
+    <circle class="o" cx="200" cy="140" r="4.5" fill="#FF2E63" style="animation-delay:-0.8s"/>
+    <circle class="o" cx="200" cy="140" r="4.5" fill="#FF2E63" style="animation-delay:-1.2s"/>
+    <circle class="o" cx="200" cy="140" r="4.5" fill="#FF2E63" style="animation-delay:-1.6s"/>
+    <rect x="296" y="152" width="44" height="34" rx="4" fill="#FF4D4D" fill-opacity="0.08" stroke="#FF4D4D" stroke-width="2"/>
+    <text x="318" y="174" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#FF4D4D">NaN</text>
+    <text x="110" y="182" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#08D9D6">clean rows ✓</text>
+    <path d="M150 178 H186" stroke="#08D9D6" stroke-width="2" marker-end="none"/>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #06</text>
+</svg>

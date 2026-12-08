@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="An equalizer dancing to a synthesized voice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+    <linearGradient id="eq" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#FF2E63"/><stop offset="1" stop-color="#08D9D6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .bar { transform-box: fill-box; transform-origin: 50% 100%; animation-name: eq; animation-timing-function: ease-in-out; animation-iteration-count: infinite; animation-direction: alternate; }
+    @keyframes eq { 0% { transform: scaleY(.12); } 50% { transform: scaleY(.7); } 100% { transform: scaleY(1); } }
+    .wave { animation: wave 1.2s linear infinite; }
+    @keyframes wave { from { transform: translateX(0); } to { transform: translateX(-40px); } }
+    .note { animation: note 3.2s ease-out infinite; }
+    @keyframes note { 0% { transform: translate(0,10px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translate(0,-40px); opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <rect class="bar" x="56" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.55s;animation-delay:-0.00s"/>
+    <rect class="bar" x="71" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.65s;animation-delay:-0.13s"/>
+    <rect class="bar" x="86" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.75s;animation-delay:-0.26s"/>
+    <rect class="bar" x="101" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.85s;animation-delay:-0.39s"/>
+    <rect class="bar" x="116" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.95s;animation-delay:-0.52s"/>
+    <rect class="bar" x="131" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.05s;animation-delay:-0.65s"/>
+    <rect class="bar" x="146" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.15s;animation-delay:-0.78s"/>
+    <rect class="bar" x="161" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.25s;animation-delay:-0.91s"/>
+    <rect class="bar" x="176" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.35s;animation-delay:-0.04s"/>
+    <rect class="bar" x="191" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.55s;animation-delay:-0.17s"/>
+    <rect class="bar" x="206" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.65s;animation-delay:-0.30s"/>
+    <rect class="bar" x="221" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.75s;animation-delay:-0.43s"/>
+    <rect class="bar" x="236" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.85s;animation-delay:-0.56s"/>
+    <rect class="bar" x="251" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.95s;animation-delay:-0.69s"/>
+    <rect class="bar" x="266" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.05s;animation-delay:-0.82s"/>
+    <rect class="bar" x="281" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.15s;animation-delay:-0.95s"/>
+    <rect class="bar" x="296" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.25s;animation-delay:-0.08s"/>
+    <rect class="bar" x="311" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:1.35s;animation-delay:-0.21s"/>
+    <rect class="bar" x="326" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.55s;animation-delay:-0.34s"/>
+    <rect class="bar" x="341" y="60" width="9" height="82" rx="3" fill="url(#eq)" style="animation-duration:0.65s;animation-delay:-0.47s"/>
+    <line x1="40" y1="146" x2="360" y2="146" stroke="#30363D" stroke-width="2"/>
+    <path class="wave" d="M-40 172 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0 q 10 -12 20 0 t 20 0" fill="none" stroke="#08D9D6" stroke-width="2.5" stroke-opacity="0.8"/>
+    <g class="note"><ellipse cx="350" cy="80" rx="6" ry="4.5" fill="#FF2E63"/><path d="M355 80 V58 L363 62" fill="none" stroke="#FF2E63" stroke-width="2.5"/></g>
+    <g class="note" style="animation-delay:-1.6s"><ellipse cx="44" cy="90" rx="6" ry="4.5" fill="#08D9D6"/><path d="M49 90 V68 L57 72" fill="none" stroke="#08D9D6" stroke-width="2.5"/></g>
+    <text x="200" y="200" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">synthesized voice · real superstar</text>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #10</text>
+</svg>

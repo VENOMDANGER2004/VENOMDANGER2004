@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A bad commit gets rolled back">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .c4 { animation: c4 6s ease-in-out infinite; }
+    @keyframes c4 { 0%,8% { opacity: 0; } 15%,58% { opacity: 1; } 66%,100% { opacity: 0; } }
+    .arc { stroke-dasharray: 120; stroke-dashoffset: 120; animation: arc 6s ease-in-out infinite; }
+    @keyframes arc { 0%,38% { stroke-dashoffset: 120; opacity: 1; } 52%,70% { stroke-dashoffset: 0; opacity: 1; } 78%,100% { stroke-dashoffset: 0; opacity: 0; } }
+    .head { animation: head 6s ease-in-out infinite; }
+    @keyframes head { 0%,10% { transform: translate(220px,163px); } 16%,56% { transform: translate(300px,163px); } 66%,100% { transform: translate(220px,163px); } }
+    .ok { opacity: 0; animation: ok 6s ease-in-out infinite; }
+    @keyframes ok { 0%,62% { opacity: 0; transform: scale(.6); } 70%,92% { opacity: 1; transform: scale(1); } 100% { opacity: 0; } }
+    .done { opacity: 0; animation: done 6s ease-in-out infinite; }
+    @keyframes done { 0%,66% { opacity: 0; } 72%,94% { opacity: 1; } 100% { opacity: 0; } }
+    .hand { transform-box: view-box; transform-origin: 0 0; animation: hand 6s linear infinite; }
+    @keyframes hand { 0%,40% { transform: rotate(0deg); } 66% { transform: rotate(-360deg); } 100% { transform: rotate(-360deg); } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <line x1="40" y1="105" x2="220" y2="105" stroke="#555" stroke-width="3"/>
+    <line class="c4" x1="220" y1="105" x2="300" y2="105" stroke="#555" stroke-width="3"/>
+    <circle cx="70" cy="105" r="11" fill="#0D0D0D" stroke="#EAEAEA" stroke-width="3"/><text x="70" y="82" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">v1</text>
+    <circle cx="145" cy="105" r="11" fill="#0D0D0D" stroke="#EAEAEA" stroke-width="3"/><text x="145" y="82" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">v2</text>
+    <circle cx="220" cy="105" r="11" fill="#0D0D0D" stroke="#EAEAEA" stroke-width="3"/><text x="220" y="82" text-anchor="middle" class="mono" font-size="12" fill="#8B949E">v3</text>
+    <circle class="ok fb" cx="220" cy="105" r="17" fill="none" stroke="#3FB950" stroke-width="3"/>
+    <g class="c4">
+      <circle cx="300" cy="105" r="11" fill="#FF4D4D" fill-opacity="0.2" stroke="#FF4D4D" stroke-width="3"/>
+      <text x="300" y="82" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#FF4D4D">v4 bug</text>
+    </g>
+    <path class="arc" d="M298 124 Q 260 168 223 126" fill="none" stroke="#08D9D6" stroke-width="3" stroke-linecap="round"/>
+    <path class="arc" d="M223 126 l1 12 M223 126 l11 4" stroke="#08D9D6" stroke-width="3" stroke-linecap="round"/>
+    <g class="head">
+      <rect x="-24" y="-11" width="48" height="20" rx="10" fill="#FF2E63"/>
+      <text x="0" y="4" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#0D0D0D">HEAD</text>
+    </g>
+    <g transform="translate(345 46)">
+      <circle r="17" fill="none" stroke="#08D9D6" stroke-width="2.5"/>
+      <line class="hand" x1="0" y1="0" x2="0" y2="-11" stroke="#08D9D6" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="0" y1="0" x2="7" y2="0" stroke="#08D9D6" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+    <text class="done mono" x="200" y="196" text-anchor="middle" font-size="14" font-weight="700" fill="#3FB950">rolled back ✓ timeline saved</text>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #07</text>
+</svg>

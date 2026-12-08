@@ -58,25 +58,81 @@ weakness:    "Just one more episode" at 2 a.m.
 
 ---
 
-## 🍿 The Watchlist
+## 🎲 Fun Facts
 
 <p align="center">
-  <img src="./assets/watchlist.svg" width="100%" alt="The Watchlist" />
+  <img src="./assets/fun-facts.svg" width="100%" alt="Fun Facts: what my watchlist taught the engineer in me" />
 </p>
 
-| | Title | What it taught the engineer in me |
-|:--:|:--|:--|
-| 🎌 | **Attack on Titan** | There is always something beyond the walls. Keep exploring past your training data |
-| 🎌 | **Death Note** | Read the rules carefully. Edge cases decide everything |
-| 🎌 | **Naruto** | Never give up on a failing build |
-| 🎌 | **Demon Slayer** | Breathe, focus, then strike the bug |
-| 🎌 | **Gintama** | Odd jobs build an unbeatable skill range |
-| 🎬 | **Breaking Bad** | Purity is everything. Clean your data first |
-| 🎬 | **Donnie Darko** | Every timeline needs a rollback plan |
-| 🎬 | **Fallen Angels** | The best work happens after midnight, under neon |
-| 🎬 | **Obsession** | Obsess over the details nobody else checks |
-| 🎤 | **Hatsune Miku** | A synthesized voice became a superstar. GenAI before it was cool |
-| 🎭 | **Ryan Gosling** | Favourite actor. A masterclass in saying more with less, which is also how I like my code |
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/01-explore.svg" width="100%" alt="Attack on Titan: There is always something beyond the walls. Keep exploring past your training data." />
+      <br><b>🎌 Attack on Titan</b>
+      <br><sub>There is always something beyond the walls. Keep exploring past your training data.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/02-edge-cases.svg" width="100%" alt="Death Note: Read the rules carefully. Edge cases decide everything." />
+      <br><b>🎌 Death Note</b>
+      <br><sub>Read the rules carefully. Edge cases decide everything.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/03-never-give-up.svg" width="100%" alt="Naruto: Never give up on a failing build." />
+      <br><b>🎌 Naruto</b>
+      <br><sub>Never give up on a failing build.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/04-strike-the-bug.svg" width="100%" alt="Demon Slayer: Breathe, focus, then strike the bug." />
+      <br><b>🎌 Demon Slayer</b>
+      <br><sub>Breathe, focus, then strike the bug.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/05-odd-jobs.svg" width="100%" alt="Gintama: Odd jobs build an unbeatable skill range." />
+      <br><b>🎌 Gintama</b>
+      <br><sub>Odd jobs build an unbeatable skill range.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/06-clean-data.svg" width="100%" alt="Breaking Bad: Purity is everything. Clean your data first." />
+      <br><b>🎬 Breaking Bad</b>
+      <br><sub>Purity is everything. Clean your data first.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/07-rollback.svg" width="100%" alt="Donnie Darko: Every timeline needs a rollback plan." />
+      <br><b>🎬 Donnie Darko</b>
+      <br><sub>Every timeline needs a rollback plan.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/08-night-shift.svg" width="100%" alt="Fallen Angels: The best work happens after midnight, under neon." />
+      <br><b>🎬 Fallen Angels</b>
+      <br><sub>The best work happens after midnight, under neon.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/09-details.svg" width="100%" alt="Obsession: Obsess over the details nobody else checks." />
+      <br><b>🎬 Obsession</b>
+      <br><sub>Obsess over the details nobody else checks.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/fun-facts/10-synth-voice.svg" width="100%" alt="Hatsune Miku: A synthesized voice became a superstar. GenAI before it was cool." />
+      <br><b>🎤 Hatsune Miku</b>
+      <br><sub>A synthesized voice became a superstar. GenAI before it was cool.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <img src="./assets/fun-facts/11-less-code.svg" width="50%" alt="Ryan Gosling: My favourite actor. A masterclass in saying more with less, which is also how I like my code." />
+      <br><b>🎭 Ryan Gosling</b>
+      <br><sub>My favourite actor. A masterclass in saying more with less, which is also how I like my code.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

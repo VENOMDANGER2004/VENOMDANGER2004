@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A diff deletes 120 lines and adds 12">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .strike { transform-box: fill-box; transform-origin: 0 50%; animation: strike 6s ease-in-out infinite; }
+    @keyframes strike { 0%,15% { transform: scaleX(0); } 32%,100% { transform: scaleX(1); } }
+    .del { animation: del 6s ease-in-out infinite; }
+    @keyframes del { 0%,36% { opacity: 1; } 44%,92% { opacity: .35; } 100% { opacity: 1; } }
+    .add { opacity: 0; animation: add 6s ease-out infinite; }
+    @keyframes add { 0%,40% { opacity: 0; transform: translateX(-16px); } 50%,92% { opacity: 1; transform: translateX(0); } 100% { opacity: 0; } }
+    .lgtm { opacity: 0; animation: lgtm 6s steps(1) infinite; }
+    @keyframes lgtm { 0% { opacity: 0; } 62% { opacity: 1; } 94% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <rect x="34" y="44" width="332" height="124" rx="8" fill="#161B22" stroke="#30363D"/>
+    <text x="48" y="66" class="mono" font-size="12" fill="#8B949E">$ git diff --stat</text>
+    <g class="mono" font-size="14" font-weight="700">
+      <g class="del">
+        <rect x="44" y="76" width="312" height="24" rx="4" fill="#FF4D4D" fill-opacity="0.12"/>
+        <text x="52" y="93" fill="#FF4D4D">- 120 lines of clever code</text>
+        <rect class="strike" x="70" y="87" width="232" height="2.5" fill="#FF4D4D"/>
+      </g>
+      <g class="add">
+        <rect x="44" y="106" width="312" height="24" rx="4" fill="#3FB950" fill-opacity="0.12"/>
+        <text x="52" y="123" fill="#3FB950">+ 12 lines that just work</text>
+      </g>
+      <text class="lgtm" x="52" y="154" fill="#08D9D6">review: LGTM ✓</text>
+    </g>
+    <text x="200" y="192" text-anchor="middle" class="mono" font-size="11" fill="#8B949E">say more with less</text>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #11</text>
+</svg>

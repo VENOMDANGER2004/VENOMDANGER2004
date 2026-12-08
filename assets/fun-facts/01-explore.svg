@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A dot leaves the training-data box to explore">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .tw { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100% { opacity: .95; } 50% { opacity: .3; } }
+    .explorer { animation: explore 5s ease-in-out infinite; }
+    @keyframes explore { 0%,12% { transform: translate(0,0); } 50%,82% { transform: translate(115px,-75px); } 100% { transform: translate(0,0); } }
+    .ring { animation: ring 1.2s ease-out infinite; }
+    @keyframes ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(3.2); opacity: 0; } }
+    .q { opacity: 0; animation: q 5s ease-in-out infinite; }
+    @keyframes q { 0%,48% { opacity: 0; } 56%,80% { opacity: 1; } 88%,100% { opacity: 0; } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <line x1="50" y1="188" x2="372" y2="188" stroke="#444" stroke-width="2"/>
+    <line x1="50" y1="44" x2="50" y2="188" stroke="#444" stroke-width="2"/>
+    <rect x="80" y="80" width="175" height="95" rx="8" fill="#FF2E63" fill-opacity="0.06"
+          stroke="#EAEAEA" stroke-opacity="0.45" stroke-dasharray="6 5"/>
+    <text x="88" y="170" class="mono" font-size="10" fill="#8B949E">training data</text>
+    <circle class="tw" cx="100" cy="100" r="4" fill="#EAEAEA" style="animation-delay:-0.00s"/>
+    <circle class="tw" cx="130" cy="95" r="4" fill="#FF2E63" style="animation-delay:-0.37s"/>
+    <circle class="tw" cx="160" cy="115" r="4" fill="#EAEAEA" style="animation-delay:-0.74s"/>
+    <circle class="tw" cx="115" cy="135" r="4" fill="#FF2E63" style="animation-delay:-1.11s"/>
+    <circle class="tw" cx="190" cy="100" r="4" fill="#EAEAEA" style="animation-delay:-1.48s"/>
+    <circle class="tw" cx="222" cy="122" r="4" fill="#FF2E63" style="animation-delay:-1.85s"/>
+    <circle class="tw" cx="145" cy="152" r="4" fill="#EAEAEA" style="animation-delay:-2.22s"/>
+    <circle class="tw" cx="200" cy="150" r="4" fill="#FF2E63" style="animation-delay:-2.59s"/>
+    <circle class="tw" cx="172" cy="136" r="4" fill="#EAEAEA" style="animation-delay:-2.96s"/>
+    <circle class="tw" cx="104" cy="118" r="4" fill="#FF2E63" style="animation-delay:-3.33s"/>
+    <circle class="tw" cx="236" cy="98" r="4" fill="#EAEAEA" style="animation-delay:-3.70s"/>
+    <circle class="tw" cx="128" cy="160" r="4" fill="#FF2E63" style="animation-delay:-4.07s"/>
+    <path d="M232 132 Q 300 120 330 62" fill="none" stroke="#08D9D6" stroke-opacity="0.25" stroke-dasharray="3 6"/>
+    <g class="explorer">
+      <circle class="ring fb" cx="215" cy="140" r="7" fill="none" stroke="#08D9D6" stroke-width="2"/>
+      <circle cx="215" cy="140" r="6" fill="#08D9D6" filter="url(#glow)"/>
+    </g>
+    <text class="q mono" x="352" y="52" font-size="22" font-weight="700" fill="#08D9D6">?</text>
+    <text x="300" y="182" class="mono" font-size="11" fill="#08D9D6" text-anchor="middle">what's out there?</text>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #01</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="A failed deploy retries until it ships">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D0D0D"/><stop offset="1" stop-color="#22091A"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect x="1" y="1" width="398" height="208" rx="14"/></clipPath>
+
+  </defs>
+  <style>
+    .lbl { font: 700 11px 'Courier New', Consolas, monospace; letter-spacing: 3px; fill: #08D9D6; }
+    .mono { font-family: 'Courier New', Consolas, monospace; }
+    .fb { transform-box: fill-box; transform-origin: center; }
+
+    .flow { animation: flow 0.8s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -12; } }
+    .s1 { animation: s1 6s steps(1) infinite; }
+    .s2 { opacity: 0; animation: s2 6s steps(1) infinite; }
+    .s3 { opacity: 0; animation: s3 6s steps(1) infinite; }
+    @keyframes s1 { 0% { opacity: 1; } 33% { opacity: 0; } }
+    @keyframes s2 { 0% { opacity: 0; } 33% { opacity: 1; } 66% { opacity: 0; } }
+    @keyframes s3 { 0% { opacity: 0; } 66% { opacity: 1; } }
+    .spin { transform-box: view-box; transform-origin: 320px 100px; animation: spin 0.8s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#card)">
+
+    <line class="flow" x1="106" y1="100" x2="174" y2="100" stroke="#555" stroke-width="3" stroke-dasharray="6 6"/>
+    <line class="flow" x1="226" y1="100" x2="294" y2="100" stroke="#555" stroke-width="3" stroke-dasharray="6 6"/>
+    <circle cx="80" cy="100" r="25" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-width="3"/>
+    <path d="M70 100 L77 108 L91 92" fill="none" stroke="#3FB950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="200" cy="100" r="25" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-width="3"/>
+    <path d="M190 100 L197 108 L211 92" fill="none" stroke="#3FB950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="s1">
+      <circle cx="320" cy="100" r="25" fill="#FF4D4D" fill-opacity="0.12" stroke="#FF4D4D" stroke-width="3"/>
+      <path d="M310 90 L330 110 M330 90 L310 110" stroke="#FF4D4D" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g class="s2">
+      <circle cx="320" cy="100" r="25" fill="#08D9D6" fill-opacity="0.08" stroke="#30363D" stroke-width="3"/>
+      <path class="spin" d="M320 75 A25 25 0 0 1 345 100" fill="none" stroke="#08D9D6" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g class="s3">
+      <circle cx="320" cy="100" r="25" fill="#3FB950" fill-opacity="0.12" stroke="#3FB950" stroke-width="3" filter="url(#glow)"/>
+      <path d="M310 100 L317 108 L331 92" fill="none" stroke="#3FB950" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g class="mono" font-size="12" fill="#8B949E" text-anchor="middle">
+      <text x="80" y="146">build</text><text x="200" y="146">test</text><text x="320" y="146">deploy</text>
+    </g>
+    <g class="mono" font-size="14" font-weight="700" text-anchor="middle">
+      <text class="s1" x="200" y="184" fill="#FF4D4D">✗ deploy failed</text>
+      <text class="s2" x="200" y="184" fill="#08D9D6">↻ trying again...</text>
+      <text class="s3" x="200" y="184" fill="#3FB950">✓ shipped. never give up.</text>
+    </g>
+  </g>
+  <rect x="1" y="1" width="398" height="208" rx="14" fill="none" stroke="#FF2E63" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="18" y="26" class="lbl">FUN FACT #03</text>
+</svg>
