@@ -44,6 +44,7 @@ side_quests: [AMV editing, AI filmmaking, horror games with RL ghosts, black-hol
 binge_list:  [Attack on Titan, Death Note, Naruto, Demon Slayer, Gintama,
               Breaking Bad, Donnie Darko, Fallen Angels, Obsession]
 on_repeat:   Hatsune Miku
+fav_actor:   Ryan Gosling
 weakness:    "Just one more episode" at 2 a.m.
 ```
 
@@ -75,6 +76,7 @@ weakness:    "Just one more episode" at 2 a.m.
 | 🎬 | **Fallen Angels** | The best work happens after midnight, under neon |
 | 🎬 | **Obsession** | Obsess over the details nobody else checks |
 | 🎤 | **Hatsune Miku** | A synthesized voice became a superstar. GenAI before it was cool |
+| 🎭 | **Ryan Gosling** | Favourite actor. A masterclass in saying more with less, which is also how I like my code |
 
 ---
 
