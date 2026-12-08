@@ -4,8 +4,8 @@
 # What it does (daily, on every push, or when you press "Run workflow"):
 #   1. snake  -> draws the crimson "symbiote" snake eating your contribution graph
 #                and publishes it to the "output" branch
-#   2. stats  -> builds the Power Level Scanner cards into ./profile/
-#                (generated in your own repo, so they never hit public rate limits)
+#   2. stats  -> builds the "Most Used Techniques" language card into ./profile/
+#                (generated in your own repo, so it never hits public rate limits)
 
 name: Profile Magic
 
@@ -51,14 +51,6 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-
-      - name: Stats card
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FF2E63&text_color=EAEAEA&icon_color=08D9D6&ring_color=FF2E63&custom_title=Power%20Level%20Scanner
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Top languages card
         uses: readme-tools/github-readme-stats-action@v1

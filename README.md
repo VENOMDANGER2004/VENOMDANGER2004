@@ -245,12 +245,8 @@ weakness:    "Just one more episode" at 2 a.m.
 ## 📊 Power Level Scanner
 
 <p align="center">
-  <img src="./profile/stats.svg" height="175" alt="GitHub stats" />
   <img src="./profile/top-langs.svg" height="175" alt="Most used languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=VENOMDANGER2004&hide_border=true&background=0D1117&stroke=252A34&ring=FF2E63&fire=FF2E63&currStreakNum=EAEAEA&currStreakLabel=FF2E63&sideNums=08D9D6&sideLabels=EAEAEA&dates=8B949E" alt="Contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=VENOMDANGER2004&hide_border=true&card_height=175&background=0D1117&stroke=252A34&ring=FF2E63&fire=FF2E63&currStreakNum=EAEAEA&currStreakLabel=FF2E63&sideNums=08D9D6&sideLabels=EAEAEA&dates=8B949E" height="175" alt="Contribution streak" />
 </p>
 
 <p align="center">
