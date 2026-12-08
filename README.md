@@ -129,7 +129,7 @@ weakness:    "Just one more episode" at 2 a.m.
     <td align="center" colspan="2">
       <img src="./assets/fun-facts/11-less-code.svg" width="50%" alt="Ryan Gosling: My favourite actor. A masterclass in saying more with less, which is also how I like my code." />
       <br><b>🎭 Ryan Gosling</b>
-      <br><sub>My favourite actor. A masterclass in saying more with less, which is also how I like my code.</sub>
+      <br><sub>Literally Me🗿🗿. A masterclass in saying more with less, which is also how I like my code.</sub>
     </td>
   </tr>
 </table>
