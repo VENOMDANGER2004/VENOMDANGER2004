@@ -41,10 +41,10 @@ base:        Punjab, India
 main_quest:  Ship AI that leaves the notebook and survives production
 specials:    [LLMs & RAG, Reinforcement Learning, Computer Vision, CUDA, Embedded C++]
 side_quests: [AMV editing, AI filmmaking, horror games with RL ghosts, black-hole renders]
-binge_list:  [Attack on Titan, Death Note, Naruto, Demon Slayer, Gintama,
+reference_culture_list:  [Attack on Titan, Death Note, Naruto, Demon Slayer, Gintama,
               Breaking Bad, Donnie Darko, Fallen Angels, Obsession]
 on_repeat:   Hatsune Miku
-fav_actor:   Ryan Gosling
+Literally Me:   Ryan Gosling
 weakness:    "Just one more episode" at 2 a.m.
 ```
 
