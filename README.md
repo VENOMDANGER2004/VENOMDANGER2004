@@ -148,11 +148,11 @@ weakness:    "Just one more episode" at 2 a.m.
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL"><img src="https://raw.githubusercontent.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL/main/6g_beamformer_easy_graph.png" alt="6G beamformer RL results" /></a>
-      <br><sub><b>6G Beamformer RL</b> · agent pushing SINR toward 15 dB</sub>
+      <a href="https://github.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL"><img src="https://raw.githubusercontent.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL/main/results/beam_tracking_hard.gif" alt="6G beamformer RL: the beam follows a moving user while two interferers transmit" /></a>
+      <br><sub><b>6G Beamformer RL</b> · finds a moving user and nulls two interferers from signal-quality reports alone</sub>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/VENOMDANGER2004/Welness_Supplements_Sales_Analysis"><img src="https://raw.githubusercontent.com/VENOMDANGER2004/Welness_Supplements_Sales_Analysis/main/images/dashboard_01_executive_overview.jpg" alt="Wellness sales Power BI dashboard" /></a>
+      <a href="https://github.com/VENOMDANGER2004/Wellness_Supplements_Sales_Analysis"><img src="https://raw.githubusercontent.com/VENOMDANGER2004/Wellness_Supplements_Sales_Analysis/main/images/dashboard_01_executive_overview.jpg" alt="Wellness sales Power BI dashboard" /></a>
       <br><sub><b>Wellness Supplement Sales Intelligence</b> · Power BI executive overview</sub>
     </td>
   </tr>
@@ -192,14 +192,15 @@ weakness:    "Just one more episode" at 2 a.m.
 | 05 | [**Audio Anomaly Vector Engine**](https://github.com/VENOMDANGER2004/AUDIO-ANOMALY-VECTOR-ENGINE) | Vector-search engine behind a YouTube/video chatbot | `Python` `Embeddings` `RAG` |
 | 06 | [**Sketch2Image**](https://github.com/VENOMDANGER2004/PROJECTSKETCH2IMAGE) | Turns rough sketches into finished images | `Stable Diffusion XL` `T2I-Adapter` |
 | 07 | [**HomeRobotLLM**](https://github.com/VENOMDANGER2004/homerobotllm) | A home robot you command in plain language | `LLMs` `Robotics` `Python` |
-| 08 | [**AI Code Review Agent**](https://github.com/VENOMDANGER2004/AICODEReview-Agent) | 🚧 Coming soon: an agent that reviews code | `LLMs` `Agents` |
+| 08 | [**AdminZero**](https://github.com/VENOMDANGER2004/AdminZero) | Seven AI agents that take over merchant-operations admin work. Rules check the facts, the LLM writes, a person approves ([live site](https://admin-zero.vercel.app)) | `LangGraph` `FastAPI` `React` `n8n` |
+| 09 | [**AI Code Review Agent**](https://github.com/VENOMDANGER2004/AICODEReview-Agent) | 🚧 Coming soon: an agent that reviews code | `LLMs` `Agents` |
 
 ### 🎮 Season 2 · The Reinforcement Learning Arc
 
 | Ep | Episode | Plot | Cast |
 |:--:|:--|:--|:--|
 | 01 | [**HorrorRL**](https://github.com/VENOMDANGER2004/HorrorRL) | First-person horror game where an RL-trained ghost learns to hunt the player | `Python` `Ursina` `Q-Learning` `DQN` `PPO` |
-| 02 | [**6G Beamformer RL**](https://github.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL) | OpenEnv-style environment where an agent steers an 8-element antenna array to lift a moving user's SINR to 15 dB, with 3 difficulty levels; evaluated with a Llama 3 8B agent | `FastAPI` `Docker` `Pydantic` `Llama 3` |
+| 02 | [**6G Beamformer RL**](https://github.com/VENOMDANGER2004/5G-6G_BEAMFORMER_RL) | An 8-element antenna array follows a moving user and nulls interferers whose positions it never sees, using only noisy signal-quality reports. Model-based RL with a belief over the hidden scene: 100% success on the hard task in simulation, against 4.5% for Q-learning | `Model-Based RL` `Particle Filter` `NumPy` `FastAPI` `Docker` |
 | 03 | [**NavigatorRL**](https://github.com/VENOMDANGER2004/NavigatorRL) | Robot navigation agent trained with reinforcement learning | `RL` `Robotics` `Python` |
 | 04 | [**Find the Survivor Before the Battery Dies**](https://github.com/VENOMDANGER2004/Find-the-Survivor-Before-Battery-Dies) | A search drone's brain: find people trapped in a collapsed building, report where they are and how badly hurt, and get home before the battery runs out | `Python` `Drones` `Simulation` |
 | 05 | [**DriftRL**](https://github.com/VENOMDANGER2004/DriftRL) | 2D car that learns to drift, with a custom physics environment | `PPO` `Gymnasium` `Pymunk` `Pygame` |
@@ -222,7 +223,7 @@ weakness:    "Just one more episode" at 2 a.m.
 |:--:|:--|:--|:--|
 | 01 | [**Credit Risk Modelling**](https://github.com/VENOMDANGER2004/CreditRiskModelling) | PD / LGD / EAD → IFRS 9 expected-loss engine with GPU XGBoost and an AutoGluon weighted ensemble | `XGBoost` `AutoGluon` `CUDA` |
 | 02 | [**Sales Forecasting & Demand Intelligence**](https://github.com/VENOMDANGER2004/End-to-End-Sales-Forecasting-Demand-Intelligence-System) | End-to-end sales forecasting and demand-intelligence system | `Python` `Forecasting` `ML` |
-| 03 | [**Wellness Supplement Sales Intelligence**](https://github.com/VENOMDANGER2004/Welness_Supplements_Sales_Analysis) | 5+ years of weekly supplement sales on Amazon, Walmart and iHerb across the USA, UK and Canada, ending in a 5-page Power BI dashboard | `Pandas` `SciPy` `Power BI` `DAX` |
+| 03 | [**Wellness Supplement Sales Intelligence**](https://github.com/VENOMDANGER2004/Wellness_Supplements_Sales_Analysis) | 5+ years of weekly supplement sales on Amazon, Walmart and iHerb across the USA, UK and Canada, ending in a 5-page Power BI dashboard | `Pandas` `SciPy` `Power BI` `DAX` |
 | 04 | [**Bitcoin Sentiment × Trade Profitability**](https://github.com/VENOMDANGER2004/Bitcoin-Sentiment-Trade-Profitability) | Does market mood move trader profits? Answered on a RAPIDS GPU stack with a Plotly Dash front end | `cuDF` `cuML` `XGBoost` `Dash` |
 | 05 | [**Customer Churn Prediction**](https://github.com/VENOMDANGER2004/Projects/blob/main/PROJ5Customer_Churn_Prediction.ipynb) | Predicts which customers are about to leave | `XGBoost` `Pandas` `Jupyter` |
 | 06 | [**Employee Attrition**](https://github.com/VENOMDANGER2004/Task2Intern) | Why people leave: attrition by department, job role, income and work-life balance | `Python` `Pandas` `EDA` |
@@ -236,8 +237,8 @@ weakness:    "Just one more episode" at 2 a.m.
 | 01 | [**Event Horizon**](https://github.com/VENOMDANGER2004/EVENTHORIZON) | Black hole calculation and simulation: gravitational lensing and an accretion disk computed in GLSL shaders and rendered in 16:9 | `Python` `ModernGL` `GLSL` `Physics` |
 | 02 | [**SIMT GPU Acceleration**](https://github.com/VENOMDANGER2004/ProjectSIMT-GPUBased-) | Speeding up workloads with SIMT-style CUDA kernels | `CUDA` `C++` |
 | 03 | [**Accelerated Data Science (UCS547)**](https://github.com/VENOMDANGER2004/UCS-547-ACCELERATEDDS-) | From NumPy to CUDA C kernels, Thrust, Numba, CuPy, NVIDIA DALI and RAPIDS, benchmarked against the CPU | `CUDA C` `Numba` `CuPy` `RAPIDS` |
-| 04 | **IoT Rogue Device & Phantom Energy Detection** | Learns normal power draw, flags phantom loads beyond 5% tolerance and cuts the relay in under 2 s (team project: wiring + firmware) | `Arduino` `C++` `ACS712` |
-| 05 | **AREOS** | Forecasts solar yield from live IoT sensor telemetry with Gradient Boosting (team project: ESP32 data + model) | `ESP32` `Arduino` `Gradient Boosting` |
+| 04 | [**IoT Phantom Power & Air Quality Monitor**](https://github.com/VENOMDANGER2004/IoT-Phantom-Power-Air-Quality-Monitor) | Switches the load on only while the room is in use, flags current that keeps flowing after switch-off and watches air quality (team project: wiring + firmware; [live site](https://io-t-phantom-power-air-quality-moni.vercel.app)) | `Arduino` `C++` `ACS712` `MQ-135` |
+| 05 | [**AREOS**](https://github.com/VENOMDANGER2004/AREOS-Solar-Power-Forecasting) | Forecasts solar output from a few weather sensors and decides between solar, grid or both; R² 0.995 on a held-out week (team project: ESP32 data + model) | `ESP32` `scikit-learn` `SVR` `Next.js` |
 
 <p align="center">
   <a href="https://github.com/VENOMDANGER2004?tab=repositories">
@@ -285,7 +286,7 @@ weakness:    "Just one more episode" at 2 a.m.
 ## 🎥 The Director's Cut — Off-Screen
 
 - 🎞️ **The Supercut (2023–2025):** my AI + live-action filmmaking reel
-- 🎬 **Thapar Movie Club:** Core Member, Media Department. Mentored the team in competitions, ran posts & reels
+- 🎬 **Thapar Movie Club:** Executive Board Member and Convener, Media Department. Mentored the team in competitions, ran posts & reels
 - 📱 **Rotaract Society:** Creative Media Department, Instagram stories
 - ✂️ **Editing bay:** Premiere Pro · DaVinci Resolve · CapCut · Photoshop · Lightroom · Canva
 - 🤖 **AI VFX lab:** Kling · Google Veo · Seedance · Hailuo · Nano Banana
@@ -327,9 +328,7 @@ weakness:    "Just one more episode" at 2 a.m.
   <a href="mailto:vsharma_be23@thapar.edu"><img src="https://img.shields.io/badge/Send_a_raven-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=252A34" alt="Email" /></a>
   <a href="https://www.instagram.com/venomosvaibhav"><img src="https://img.shields.io/badge/@venomosvaibhav-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=252A34" alt="venomosvaibhav on Instagram" /></a>
   <a href="https://www.kaggle.com/vaibhavsharma6017"><img src="https://img.shields.io/badge/Kaggle-vaibhavsharma6017-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=252A34" alt="Kaggle" /></a>
-  <!-- Add your LinkedIn by replacing YOUR-HANDLE and removing these comment marks:
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=252A34" alt="LinkedIn" /></a>
-  -->
+  <a href="https://www.linkedin.com/in/vaibhav-sharma-59598a286"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=252A34" alt="LinkedIn" /></a>
 </p>
 
 <details>
